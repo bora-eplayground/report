@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-cream: #FAF6F0;
+  --bg-warm: #F5EDE0;
+  --primary-deep: #2D3142;
+  --accent-gold: #D4A574;
+  --accent-gold-dark: #8B6914;
+  --text-body: #4A4A4A;
+  --text-muted: #9B8B7E;
+  --border-soft: #E8DFD0;
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-body: 'Plus Jakarta Sans', system-ui, sans-serif;
+}
+
+* {
+  font-family: var(--font-body);
+}
+
+body {
+  background: var(--bg-cream);
+  color: var(--text-body);
+  margin: 0;
+}
